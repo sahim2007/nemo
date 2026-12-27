@@ -24,6 +24,6 @@ Configured in `.env` (see `.env.example` for keys such as `SECRET_KEY`, `ADMIN_P
 - `screenshots/` — UI screenshots captured during local testing.
 
 ## Screenshots
-- Home / Lost & Found feed: `home.png`
-- Report form: `report.png`
-- Item detail view: `item-detail.png`
+- **Home / Lost & Found feed:** ![Nemo home feed](home.png)
+- **Report form:** ![Nemo report form](report.png)
+- **Item detail view:** ![Nemo item detail](item-detail.png)
